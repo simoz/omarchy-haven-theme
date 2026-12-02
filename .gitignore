@@ -56,3 +56,6 @@ graphify-out/
 
 # Local image-generation references; not distributed with the theme.
 /originals/
+
+# Ignore local Claude Code configuration (preview launcher, settings)
+/.claude/
